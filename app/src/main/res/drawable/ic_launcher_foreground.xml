@@ -4,12 +4,22 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
+    <!-- Geldbörse -->
     <path
-        android:pathData="M38,36 H70 A8,8 0 0 1 78,44 V64 A8,8 0 0 1 70,72 H38 A8,8 0 0 1 30,64 V44 A8,8 0 0 1 38,36 Z"
+        android:pathData="M36,38 H72 A6,6 0 0 1 78,44 V66 A6,6 0 0 1 72,72 H36 A6,6 0 0 1 30,66 V44 A6,6 0 0 1 36,38 Z"
         android:strokeWidth="4"
         android:strokeColor="#FFFFFFFF"
         android:fillColor="#00000000" />
     <path
-        android:fillColor="#FFFFFFFF"
-        android:pathData="M48,45 L63,54 L48,63 Z" />
+        android:pathData="M60,49 H78 V61 H60 A6,6 0 0 1 60,49 Z"
+        android:fillColor="#FFFFFFFF" />
+    <path
+        android:pathData="M62,55 m-2.5,0 a2.5,2.5 0 1 0 5,0 a2.5,2.5 0 1 0 -5,0"
+        android:fillColor="#FF1FA97A" />
+    <path
+        android:pathData="M38,38 L62,30 L66,38"
+        android:strokeWidth="4"
+        android:strokeLineJoin="round"
+        android:strokeColor="#FFFFFFFF"
+        android:fillColor="#00000000" />
 </vector>

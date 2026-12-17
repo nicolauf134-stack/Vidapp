@@ -12,5 +12,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "VidApp"
+rootProject.name = "Haushaltsbuch"
 include(":app")
